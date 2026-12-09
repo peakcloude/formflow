@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f8fc; color: #0f172a; font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea { font: inherit; }
+button:disabled { cursor: not-allowed; opacity: .62; }
+
+.button-primary { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; border: 1px solid #4f46e5; border-radius: .65rem; background: #4f46e5; padding: .72rem 1rem; color: white; font-size: .875rem; font-weight: 650; box-shadow: 0 1px 2px #1e1b4b1a; transition: background .15s, border-color .15s; }
+.button-primary:hover { border-color: #4338ca; background: #4338ca; }
+.button-secondary { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #dbe1eb; border-radius: .65rem; background: white; padding: .68rem 1rem; color: #334155; font-size: .875rem; font-weight: 600; transition: background .15s; }
+.button-secondary:hover { background: #f8fafc; }
+.panel { overflow: hidden; border: 1px solid #e2e8f0; border-radius: 1rem; background: white; box-shadow: 0 1px 3px #0f172a08; }
+.eyebrow { color: #818aa0; font-size: .65rem; font-weight: 750; letter-spacing: .14em; }
+.field-label { display: block; margin-bottom: .5rem; color: #334155; font-size: .82rem; font-weight: 650; }
+.field-input { display: block; width: 100%; border: 1px solid #dbe1eb; border-radius: .65rem; background: white; padding: .75rem .85rem; color: #0f172a; font-size: .875rem; outline: none; transition: border .15s, box-shadow .15s; }
+.field-input::placeholder { color: #a0a9b8; }
+.field-input:focus { border-color: #818cf8; box-shadow: 0 0 0 3px #6366f11c; }
+.field-input:disabled { background: #f8fafc; color: #64748b; }
+.notice-error, .notice-success { border-radius: .75rem; padding: .85rem 1rem; font-size: .85rem; }
+.notice-error { border: 1px solid #fecaca; background: #fff1f2; color: #be123c; }
+.notice-success { border: 1px solid #a7f3d0; background: #ecfdf5; color: #047857; }
+.public-page { display: flex; min-height: 100vh; align-items: flex-start; justify-content: center; background: #f7f8fc; padding: 2.5rem 1rem; }
+@media (min-width: 640px) { .public-page { align-items: center; padding: 3.5rem 1.5rem; } }
