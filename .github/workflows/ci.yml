@@ -46,4 +46,6 @@ jobs:
         with:
           context: ./frontend
           push: ${{ github.event_name == 'push' }}
+	  build-args: |
+  	    NEXT_PUBLIC_API_BASE_URL=http://172.174.242.180:4000
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/formflow-frontend:sha-${{ github.sha }}
