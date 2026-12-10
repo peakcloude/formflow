@@ -38,14 +38,14 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: ./backend
-          push: ${{ github.event_name == 'push' }}
+          push: "${{ github.event_name == 'push' }}"
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/formflow-backend:sha-${{ github.sha }}
 
       - name: Build and publish frontend
         uses: docker/build-push-action@v6
         with:
           context: ./frontend
-          push: ${{ github.event_name == 'push' }}
-	  build-args: |
-  	    NEXT_PUBLIC_API_BASE_URL=http://172.174.242.180:4000
+          push: "${{ github.event_name == 'push' }}"
+          build-args: |
+            NEXT_PUBLIC_API_BASE_URL=http://172.174.242.180:4000
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/formflow-frontend:sha-${{ github.sha }}
