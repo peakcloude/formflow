@@ -1,0 +1,7 @@
+services:
+  frontend:
+    image: peakcloude/formflow-frontend:sha-a2f6215d6f96d69b0afbf9b2b468fa65e1877948
+    container_name: formflow-web
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
